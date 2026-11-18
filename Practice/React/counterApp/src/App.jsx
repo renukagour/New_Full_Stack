@@ -30,8 +30,12 @@ function App() {
     <>
       <h1>Counter App</h1>
       <p>Count is {counter}</p>
-      <button onClick={addValue}>Increase</button>
+      <div> 
+     <button onClick={addValue}>Increase</button>
+     <br />
       <button onClick={removeValue}>Decrease</button>
+      </div>
+    
       <footer>Counter in footer {counter}</footer>
     </>
   );
