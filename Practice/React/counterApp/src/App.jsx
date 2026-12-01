@@ -14,6 +14,13 @@ function App() {
       alert("not allowed");
     } else {
       setCounter(counter + 1);
+      setCounter(counter + 1);
+      setCounter(counter + 1);
+      // above only set to increase by 1 so use below
+      setCounter(prevCounter=>prevCounter+1);
+      setCounter(prevCounter=>prevCounter+1);
+      setCounter(prevCounter=>prevCounter+1);
+
     }
   };
   const removeValue = () => {
