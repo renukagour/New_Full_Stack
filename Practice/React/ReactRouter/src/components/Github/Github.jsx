@@ -1,3 +1,4 @@
+// eslint-disable-next-line no-unused-vars
 import { useEffect, useState } from "react";
 import { useLoaderData } from "react-router-dom";
 
@@ -24,6 +25,7 @@ const data=useLoaderData()
 
 export default Github;
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const githubInfoLoader=async()=>{
    const res=await fetch("https://api.github.com/users/renukagour")
    return res.json();
